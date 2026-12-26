@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c3a">
+  <meta name="description" content="An offline-first travel safety and emergency companion.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Travel Companion</title>
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="eyebrow">TRAVEL SAFETY</span><h1>Travel Companion</h1></div>
+    <span id="networkStatus" class="status">Checking connection…</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR OFFLINE SAFETY NET</p>
+      <h2>Help and essential information, even when you're offline.</h2>
+      <p>Set up your information and download language resources before travelling.</p>
+      <button id="installButton" class="button secondary hidden">Install app</button>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><div><p class="eyebrow">01 / PERSONAL PROFILE</p><h2>Medical & emergency details</h2></div></div>
+      <p class="muted">Your profile is encrypted on this device. Choose a passphrase you can remember.</p>
+      <form id="profileForm">
+        <div class="grid">
+          <label>Full name<input id="fullName" autocomplete="name"></label>
+          <label>Emergency contact name<input id="contactName"></label>
+          <label>Emergency contact phone<input id="contactPhone" type="tel"></label>
+          <label>Blood group (optional)<input id="bloodGroup" placeholder="e.g. O+"></label>
+          <label class="wide">Medical conditions<textarea id="conditions" rows="2" placeholder="List any relevant conditions"></textarea></label>
+          <label class="wide">Allergies<textarea id="allergies" rows="2" placeholder="List known allergies"></textarea></label>
+          <label class="wide">Medications<textarea id="medications" rows="2" placeholder="List current medications"></textarea></label>
+        </div>
+        <label>Encryption passphrase<input id="profilePassphrase" type="password" minlength="8" required autocomplete="new-password"></label>
+        <div class="actions"><button class="button" type="submit">Encrypt & save profile</button><button class="button secondary" type="button" id="loadProfile">Unlock saved profile</button></div>
+        <p id="profileMessage" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">02 / LANGUAGE ASSISTANCE</p><h2>Offline emergency phrases</h2>
+      <p class="muted">Download a phrase pack while online. The downloaded pack remains available offline.</p>
+      <div class="actions">
+        <label class="compact">Language<select id="languageSelect"><option value="es">Spanish</option><option value="fr">French</option><option value="hi">Hindi</option></select></label>
+        <button id="downloadLanguage" class="button">Download language pack</button>
+      </div>
+      <div id="phrases" class="phrase-list"><p class="muted">Choose a language and download its phrases.</p></div>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">03 / SOS ASSISTANCE</p><h2>Prepare an emergency message</h2>
+      <p class="muted">Allow location access to include your coordinates. Review the message before sharing it.</p>
+      <label>What do you need help with?<textarea id="helpDescription" rows="2">I need assistance. Please contact me.</textarea></label>
+      <div class="actions"><button id="getLocation" class="button secondary">Get my location</button><span id="locationStatus" class="muted" role="status">Location not retrieved.</span></div>
+      <label>Editable SOS message<textarea id="sosMessage" rows="5">I need help. Please contact me.</textarea></label>
+      <div class="actions"><button id="buildSOS" class="button">Generate SOS message</button><button id="shareSOS" class="button secondary">Share / send</button></div>
+      <p class="small muted">Sharing or SMS requires a supported device app and, for transmission, network or cellular service. This app does not contact emergency services automatically.</p>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">04 / CLOUD BACKUP</p><h2>Encrypted cloud synchronization</h2>
+      <p class="muted">Create an account to back up the encrypted profile. Your encryption passphrase is not sent to the server.</p>
+      <form id="accountForm">
+        <div class="grid">
+          <label>Email<input id="accountEmail" type="email" required autocomplete="email"></label>
+          <label>Account password<input id="accountPassword" type="password" minlength="8" required autocomplete="current-password"></label>
+        </div>
+        <div class="actions"><button class="button" type="button" id="register">Create account</button><button class="button secondary" type="button" id="login">Sign in</button><button class="button secondary" type="button" id="syncNow">Upload encrypted backup</button><button class="button secondary" type="button" id="restoreBackup">Restore cloud backup</button></div>
+      </form>
+      <p id="syncMessage" class="message" role="status"></p>
+    </section>
+
+    <footer><p>Travel Companion is an additional safety aid, not a replacement for local emergency services or professional medical advice.</p></footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

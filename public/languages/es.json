@@ -1,0 +1,33 @@
+{
+  "language": "Spanish",
+  "phrases": [
+    {
+      "en": "I need help.",
+      "translation": "Necesito ayuda."
+    },
+    {
+      "en": "Please call an ambulance.",
+      "translation": "Por favor, llame a una ambulancia."
+    },
+    {
+      "en": "I need medical assistance.",
+      "translation": "Necesito asistencia médica."
+    },
+    {
+      "en": "I am lost.",
+      "translation": "Estoy perdido/a."
+    },
+    {
+      "en": "I am allergic to this medicine.",
+      "translation": "Soy alérgico/a a este medicamento."
+    },
+    {
+      "en": "I am having difficulty breathing.",
+      "translation": "Tengo dificultad para respirar."
+    },
+    {
+      "en": "Where is the nearest hospital?",
+      "translation": "¿Dónde está el hospital más cercano?"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "language": "French",
+  "phrases": [
+    {
+      "en": "I need help.",
+      "translation": "J'ai besoin d'aide."
+    },
+    {
+      "en": "Please call an ambulance.",
+      "translation": "Appelez une ambulance, s'il vous plaît."
+    },
+    {
+      "en": "I need medical assistance.",
+      "translation": "J'ai besoin d'une assistance médicale."
+    },
+    {
+      "en": "I am lost.",
+      "translation": "Je suis perdu(e)."
+    },
+    {
+      "en": "I am allergic to this medicine.",
+      "translation": "Je suis allergique à ce médicament."
+    },
+    {
+      "en": "I am having difficulty breathing.",
+      "translation": "J'ai du mal à respirer."
+    },
+    {
+      "en": "Where is the nearest hospital?",
+      "translation": "Où se trouve l'hôpital le plus proche ?"
+    }
+  ]
+}

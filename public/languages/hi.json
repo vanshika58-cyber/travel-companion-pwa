@@ -1,0 +1,33 @@
+{
+  "language": "Hindi",
+  "phrases": [
+    {
+      "en": "I need help.",
+      "translation": "मुझे मदद चाहिए।"
+    },
+    {
+      "en": "Please call an ambulance.",
+      "translation": "कृपया एम्बुलेंस बुलाइए।"
+    },
+    {
+      "en": "I need medical assistance.",
+      "translation": "मुझे चिकित्सा सहायता चाहिए।"
+    },
+    {
+      "en": "I am lost.",
+      "translation": "मैं रास्ता भटक गया/गई हूँ।"
+    },
+    {
+      "en": "I am allergic to this medicine.",
+      "translation": "मुझे इस दवा से एलर्जी है।"
+    },
+    {
+      "en": "I am having difficulty breathing.",
+      "translation": "मुझे साँस लेने में कठिनाई हो रही है।"
+    },
+    {
+      "en": "Where is the nearest hospital?",
+      "translation": "सबसे नज़दीकी अस्पताल कहाँ है?"
+    }
+  ]
+}
